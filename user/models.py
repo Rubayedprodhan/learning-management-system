@@ -5,9 +5,9 @@ from django.db import models
 from django.contrib.auth.models import AbstractUser
 
 USER_ROLES = ( 
-    ('admin', 'admin')
-    ('Teacher', 'Teacher')
-    ('Studernt', 'Student')
+    ('admin', 'Admin'),
+    ('Teacher', 'Teacher'),
+   ('student', 'Student'),
 )
 
 class User(AbstractUser):

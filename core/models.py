@@ -30,7 +30,7 @@ class Course(models.Model):
 class Lesson(models.Model):
     title = models.TextField()
     description = models.CharField(max_length=255)
-    video = models.FieldFile(upload_to ='lesson_videoes')
+    video = models.FileField(upload_to='lesson_videos/')
     course_id = models.ForeignKey(Course, on_delete=models.CASCADE)
     is_active = models.BooleanField(default=True)
     created_at = models.DateTimeField(auto_now_add=True)
@@ -43,7 +43,7 @@ class Material(models.Model):
     title = models.CharField(max_length=255)
     description = models.TextField()
     file_type = models.CharField(max_length=100)
-    file = models.FieldFile(upload_to='materials')
+    file = models.FileField(upload_to='Materials/')
     coures_id = models.ForeignKey(Course, on_delete=models.CASCADE)
     is_active = models.BooleanField(default=True)
     created_at = models.DateTimeField(auto_now_add=True)
